@@ -353,6 +353,9 @@ margin-bottom: 1rem;
   background-image: url(../assets/images/dashboard.png);
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+.conteudo-dashboard {
   padding: 5rem;
 }
 
@@ -380,3 +383,156 @@ margin-bottom: 1rem;
 
 
 
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 42px;
+  background-color: #f0f6fa;
+  border-bottom: 1px solid #dbe3ea;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-site {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0b1b2e;
+  text-decoration: none;
+}
+
+.logo-icone {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0b1b2e;
+  color: #f0f6fa;
+  border-radius: 3px;
+  font-size: 18px;
+}
+
+.links-site {
+  display: flex;
+  gap: 28px;
+}
+
+.links-site a {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  color: #5a6573;
+  text-decoration: none;
+}
+
+.links-site a:hover,
+.links-site a.ativo {
+  color: #0b1b2e;
+  font-weight: 600;
+}
+
+.acoes-site {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.botao-entrar {
+  border: 1px solid #0b1b2e;
+  color: #0b1b2e;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 7px 16px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+
+.botao-entrar:hover {
+  background-color: #0b1b2e;
+  color: #f0f6fa;
+}
+
+.botao-contato {
+  background-color: #ff9216;
+  color: #0b1b2e;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 2px;
+  text-decoration: none;
+}
+
+.botao-contato:hover {
+  background-color: #c96f08;
+  color: #0b1b2e;
+}
+
+.rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 60px 42px;
+  background-color: #050f1d;
+  color: #e8eef3;
+}
+
+.rodape-marca {
+  max-width: 320px;
+}
+
+.rodape-marca h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.rodape-marca p {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  color: #aab4bf;
+}
+
+.rodape-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rodape-links a {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #d0d7de;
+  text-decoration: none;
+}
+
+.rodape-links a:hover {
+  color: #ff9216;
+}
+
+.rodape-coordenadas {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  color: #aab4bf;
+}
+
+@media (max-width: 800px) {
+  .cabecalho,
+  .rodape {
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .links-site {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}

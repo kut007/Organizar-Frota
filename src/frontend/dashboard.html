@@ -10,6 +10,7 @@
     <title>NaviFrota - Dashboard</title>
 </head>
 <body class="body-dashboard">
+<main class="conteudo-dashboard">
 <h4 class="textinho-banner">PAINEL DE COMANDO</h4>
 <h1 class="textao-banner-faq">Visão geral da frota</h1>
 
@@ -18,21 +19,21 @@
     <div class="card" style="width: 18rem; height: 8rem;">
     <div class="card-body">
         <span class="badge badge-subtle theme-success w-auto">EM ROTA</span>
-        <h1><strong>3</strong></h1>
+        <h1><strong id="total-em-rota">0</strong></h1>
     </div>
     </div>
 
     <div class="card" style="width: 18rem; height: 8rem;">
     <div class="card-body">
         <span class="badge badge-subtle theme-success w-auto">NO PORTO</span>
-        <h1><strong>2</strong></h1>
+        <h1><strong id="total-no-porto">0</strong></h1>
     </div>
     </div>
 
     <div class="card" style="width: 18rem; height: 8rem;">
     <div class="card-body">
         <span class="badge badge-subtle theme-success w-auto">MANUTENÇÃO</span>
-        <h1><strong>1</strong></h1>
+        <h1><strong id="total-manutencao">0</strong></h1>
     </div>
     </div>
 
@@ -61,47 +62,16 @@
       <th scope="col">STATUS</th>
     </tr>
   </thead>
-  <tbody>
-    <tr>
-      <th scope="row">Atlântico Sul</th>
-      <td>Porta-contêiner</td>
-      <td>Santos</td>
-      <td><span class="badge badge-subtle theme-success w-6">EM ROTA</span></td>
-    </tr>
-    <tr>
-      <th scope="row">Maré Alta</th>
-      <td>Rebocador</td>
-      <td>Paranaguá</td>
-      <td><span class="badge badge-subtle theme-secondary w-6">NO PORTO</span></td>
-    </tr>
-    <tr>
-      <th scope="row">Estrela do Norte</th>
-      <td>Graneleiro</td>
-      <td>Itaqui</td>
-      <td><span class="badge badge-subtle theme-success w-6">EM ROTA</span></td>
-    </tr>
-    <tr>
-      <th scope="row">Brisa Azul</th>
-      <td>Supply offshore</td>
-      <td>Macaé</td>
-      <td><span class="badge badge-subtle theme-warning w-6">MANUTENÇÃO</span></td>
-    </tr>
-    <tr>
-      <th scope="row">Ventania</th>
-      <td>Petroleiro</td>
-      <td>Suape</td>
-      <td><span class="badge badge-subtle theme-success w-6">EM ROTA</span></td>
-    </tr>
-    <tr>
-      <th scope="row">Corais</th>
-      <td>Lancha de apoio</td>
-      <td>Rio de Janeiro</td>
-      <td><span class="badge badge-subtle theme-secondary w-6">NO PORTO</span></td>
-    </tr>
+  <tbody id="tabela-embarcacoes">
   </tbody>
 </table>
 </div>
 </section>
 
+</main>
+
+<script src="js/dashboard.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/footer.js"></script>
 </body>
 </html>

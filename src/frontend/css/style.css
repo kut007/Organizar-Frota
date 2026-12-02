@@ -549,3 +549,30 @@ margin-bottom: 1rem;
     gap: 16px;
   }
 }
+
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+
+.banner-sobre, .banner-faq, .banner-servicos,
+.banner-contato, .banner-catalogo {
+  height: auto;
+  min-height: 15rem;
+  padding: clamp(1.5rem, 6vw, 5rem);
+  background-position: center;
+}
+
+.imagem-principal {
+  height: auto;
+  min-height: 36rem;
+  padding: clamp(1.5rem, 6vw, 5rem);
+  background-position: center;
+}
+.imagem-principal > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+.botao-dashboard { margin-top: 0; max-width: 100%; }
+.botao-catalogo { max-width: 100%; }

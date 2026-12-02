@@ -576,3 +576,69 @@ img { max-width: 100%; height: auto; }
 }
 .botao-dashboard { margin-top: 0; max-width: 100%; }
 .botao-catalogo { max-width: 100%; }
+
+.card-info { width: 350px; max-width: 100%; height: auto; min-height: 260px; }
+.card-info table { width: 100%; }
+.card-info td, .card-info th { word-break: break-word; }
+
+.contato-info { word-break: break-word; }
+.nome, .contato, .enviar {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.contato { resize: vertical; min-height: 200px; height: 200px; }
+
+.bodylogin { height: auto; min-height: 100vh; min-height: 100dvh; padding: 1rem; }
+.formulario { width: min(100%, 40rem); }
+.naotem { flex-wrap: wrap; text-align: center; }
+
+.tabela { overflow-x: auto; }
+.table { height: auto; min-width: 34rem; }
+
+.accordion { padding-left: 1rem; padding-right: 1rem; }
+
+@media (max-width: 900px) {
+  .container-sobre { flex-direction: column; gap: 0; }
+  .quadrado { padding: 1.5rem 1.25rem; }
+  .textao-sobre br { display: none; }
+  .secao-contato { width: 92%; }
+  .formu { width: 100%; padding: 2.5rem 1.25rem 1rem; }
+  .conteudo-dashboard { padding: 2.5rem 1.25rem; }
+  .tabela { max-width: 100%; padding: 1.25rem; }
+}
+
+@media (max-width: 600px) {
+  .textao-banner-sobre br { display: none;}
+ 
+  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 60px;}
+
+  .imagem-principal > p { flex-direction: column; margin-top: 2rem; }
+  .imagem-principal > p a { display: block; }
+  .botao-dashboard, .botao-catalogo {
+    width: 100%;
+    height: 64px;
+    font-size: 20px;
+  }
+
+  .container-cards { gap: 14px; }
+  .container-cards .card { margin: 0; padding: 1.5rem; }
+  .card-home { width: 100%; }
+  .card-dash { width: calc(50% - 7px); padding: 1rem; }
+  .card-dash h1 { font-size: 1.6rem; }
+
+  .card-info { width: 100%; }
+  .contato-info { padding: 1.25rem; }
+  .secao-contato { width: 100%; border-radius: 0; margin-top: 1.5rem; }
+
+  .formulario { padding: 20px; }
+  .naotem { margin-top: 2rem; }
+  .accordion { margin-top: 2rem; }
+}
+
+@media (max-width: 380px) {
+  .card-dash { width: 100%; }
+  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 50px;}
+}

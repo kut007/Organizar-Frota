@@ -122,6 +122,19 @@ font-size: 100px;
   font-size: 25px;
 }
 
+.card-home {
+  width: 28rem; max-width: 100%; max-height: 50%;
+}
+.card-dash {
+   width: 18rem; min-height: 8rem;
+}
+.card-dash h1 {
+   font-size: 2rem; 
+}
+.cards { 
+  padding: clamp(1rem, 5vw, 6.25rem); 
+}
+
 .body-sobrenos {
   background-color: aliceblue;
 }

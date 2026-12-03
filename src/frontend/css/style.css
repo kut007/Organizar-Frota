@@ -604,6 +604,7 @@ img { max-width: 100%; height: auto; }
   .container-sobre { flex-direction: column; gap: 0; }
   .quadrado { padding: 1.5rem 1.25rem; }
   .textao-sobre br { display: none; }
+  .textao-sobre {font-size: 30px};
   .secao-contato { width: 92%; }
   .formu { width: 100%; padding: 2.5rem 1.25rem 1rem; }
   .conteudo-dashboard { padding: 2.5rem 1.25rem; }
@@ -613,7 +614,8 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 600px) {
   .textao-banner-sobre br { display: none;}
  
-  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 60px;}
+  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 50px;}
+  .textao-sobre {font-size: 25px};
 
   .imagem-principal > p { flex-direction: column; margin-top: 2rem; }
   .imagem-principal > p a { display: block; }
@@ -640,5 +642,6 @@ img { max-width: 100%; height: auto; }
 
 @media (max-width: 380px) {
   .card-dash { width: 100%; }
-  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 50px;}
+  .texto-principal, .textao-banner-faq, .textao-banner-sobre {font-size: 40px;}
+  .textao-sobre {font-size: 20px};
 }
